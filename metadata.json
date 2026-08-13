@@ -1,0 +1,8 @@
+{
+  "name": "Bhawkaal hai jo kareja",
+  "description": "Dabang Salon - Bihar & UP Local Barber Shop & Lofi Music Vibe Zone",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
